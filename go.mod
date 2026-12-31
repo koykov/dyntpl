@@ -16,7 +16,7 @@ require (
 	github.com/koykov/byteptr v1.0.2 // indirect
 	github.com/koykov/entry v1.0.2 // indirect
 	github.com/koykov/x2bytes v1.0.4 // indirect
-	golang.org/x/sys v0.30.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
-	golang.org/x/tools v0.24.0 // indirect
+	golang.org/x/sys v0.46.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
+	golang.org/x/tools v0.47.0 // indirect
 )
